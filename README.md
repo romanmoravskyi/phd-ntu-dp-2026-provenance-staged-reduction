@@ -80,6 +80,13 @@ On Windows, clone into a short folder such as `C:\work`, or allow long paths fir
 git config --global core.longpaths true
 ```
 
+## Get the code
+
+```
+git clone https://github.com/romanmoravskyi/phd-ntu-dp-2026-provenance-staged-reduction.git
+cd phd-ntu-dp-2026-provenance-staged-reduction
+```
+
 ## Build
 
 From the root of the repository, in PowerShell:
