@@ -1,0 +1,16 @@
+{
+    "sourceIndex":  "aging-l-rep1-aggregate",
+    "policyId":  "aging-l-rep1-r3",
+    "demotedAt":  1788363095743,
+    "alertCountTotal":  118603,
+    "readingCountTotal":  474412,
+    "sensorCount":  5000,
+    "firstWindowStart":  1788354188221,
+    "lastWindowEnd":  1788355628628,
+    "ladderPath":  [
+                       "DETAILED",
+                       "SUMMARY",
+                       "AGGREGATE",
+                       "NONE"
+                   ]
+}

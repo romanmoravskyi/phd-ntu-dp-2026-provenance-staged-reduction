@@ -1,0 +1,11 @@
+{
+  "type": "record",
+  "name": "SenMLPack",
+  "namespace": "org.romanmoravskyi.phd.common.model",
+  "doc": "Avro wire envelope for one RFC 8428 SenML pack from a smart meter. One Kafka record is one pack. This is the reading input of the pipeline.",
+  "fields": [
+    { "name": "records", "type": { "type": "array", "items": "SenMLRecord" } },
+    { "name": "meterId", "type": "string", "doc": "Kafka key duplicated for convenient downstream use. Maps to the pipeline's sensorId." },
+    { "name": "packTimestamp", "type": "long", "doc": "Producer wall-clock epoch milliseconds." }
+  ]
+}

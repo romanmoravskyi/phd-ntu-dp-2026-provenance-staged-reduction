@@ -1,0 +1,92 @@
+﻿{
+    "runId":  "l-rep1",
+    "arm":  "L",
+    "rep":  1,
+    "campaign":  "2026-09-02-calibration-large",
+    "preregCommit":  "511d340c9b938cb0fd711257d304c4f3141d31a9",
+    "status":  "completed",
+    "openSearchUrl":  "http://localhost:9220",
+    "openSearchVersion":  "opensearch 2.15.0",
+    "openSearchContainer":  "pav2-opensearch-node",
+    "openSearchImage":  "opensearchproject/opensearch:2.15.0",
+    "openSearchImageId":  "sha256:1963b3ece46dfe1a17cd633fb2e9cea22bd20753a295f39c2f513ce0070cad42",
+    "flinkJobJar":  null,
+    "clusterHealthAtStart":  "yellow",
+    "sourceIndex":  "provenance-detailed-000002",
+    "sourceIndexCreationDateMs":  1788352607654,
+    "sourceIndexAgeMsAtStart":  8777501,
+    "subgraphIndex":  "provenance-subgraphs-000002",
+    "tombstoneIndex":  "scratch-calib-tombstones",
+    "expectedDocCount":  118603,
+    "observedDocCount":  118603,
+    "distinctAlertIdCount":  118603,
+    "predictedGroupCountG":  6017,
+    "attributionField":  "subgraph-only",
+    "registerDimension":  "per-alert",
+    "readingValueMappedType":  "double",
+    "ageR1":  "10m",
+    "ageR2":  "20m",
+    "ageR3":  "30m",
+    "thresholdsShrunk":  true,
+    "frozenThresholds":  "1d/2d/3d (design-lock section 7)",
+    "ismJobIntervalMinutes":  1,
+    "ismJitter":  0,
+    "r3Mechanism":  "scripted-tombstone + ISM policy delete (registered fallback, design-lock section 1 rung R3; policy-triggered actuator pending C2)",
+    "cloneIndex":  "aging-l-rep1-detailed",
+    "summaryIndex":  "aging-l-rep1-summary",
+    "aggregateIndex":  "aging-l-rep1-aggregate",
+    "policies":  [
+                     "aging-l-rep1-r1",
+                     "aging-l-rep1-r2",
+                     "aging-l-rep1-r3"
+                 ],
+    "createdIndices":  [
+                           "aging-l-rep1-detailed",
+                           "aging-l-rep1-summary",
+                           "aging-l-rep1-aggregate"
+                       ],
+    "deletedIndices":  [
+                           "aging-l-rep1-detailed",
+                           "aging-l-rep1-summary",
+                           "aging-l-rep1-aggregate"
+                       ],
+    "sampleAlertIds":  [
+                           "00005a18-65e6-471b-964c-1a69ff65b9d1",
+                           "00014fac-e14e-4f96-bea1-dd322c7521bc",
+                           "00020b3f-04fa-4e6f-be55-75d4c89e4c21"
+                       ],
+    "sampleSensorIds":  [
+                            "urn:dev:mac:C07C36002801",
+                            "urn:dev:mac:D86641C7B1CB",
+                            "urn:dev:mac:E8EB52D06960"
+                        ],
+    "sampleSubgraphRefs":  [
+                               "7b2946970c4246a1eb16d4eee399de9edc5f7f3955bf116eeb8e17c10f56ac1c",
+                               "3626d525443b6fa7a8a461eedbb4b98468951b059ead979bbd781936557906ea",
+                               "88a1bfba6f27602656c922e5b2fd6bd37662362ebd8b8d34af861e09ce523cfc"
+                           ],
+    "timeRangeT1":  1788354188221,
+    "timeRangeT2":  1788355628628,
+    "disclosedBounds":  [
+                            "MaxConditionWaitMinutes=30 (operational patience bound per rung; exceeding it FAILS the run, nothing is truncated)",
+                            "SettleSeconds=15 between _forcemerge and each storage reading (Gate 2 verify.sh value); two complete cycles of [retention-lease wait, forcemerge, refresh, settle, read, store==live-segment check], one reading each (C3 spread)",
+                            "composite-aggregation pagination page size 1000 (exact counts, no sampling)",
+                            "Q4 per-meter list captured at page size 10000; the run fails loudly if a meter owns more (never truncated silently)",
+                            "ISM history granularity 1 min (design-lock section 4 item 4, disclosed)"
+                        ],
+    "startedAtUtc":  "2026-09-02T15:03:05.8544321Z",
+    "endedAtUtc":  "2026-09-02T15:35:27.9359693Z",
+    "rungWindows":  {
+                        "cloneCreatedAtMs":  1788361386206,
+                        "r1-startUtc":  "2026-09-02T15:05:46.5743938Z",
+                        "r1-endUtc":  "2026-09-02T15:16:02.6728732Z",
+                        "r2-startUtc":  "2026-09-02T15:16:45.6553339Z",
+                        "r2-endUtc":  "2026-09-02T15:26:01.5769782Z",
+                        "r2-bucketEndFill":  "update_by_query updated=6017 (disclosed post-transform constant fill; see policy-aging-l-rep1-r2.json comment block)",
+                        "r3-tombstoneDocId":  "9xC_YqABCpOtAfqMPsnr",
+                        "r3-startUtc":  "2026-09-02T15:31:36.1437577Z",
+                        "r3-endUtc":  "2026-09-02T15:34:51.5507180Z"
+                    },
+    "repoCommit":  "78d5010eb18c83b9fb9361d3bddc68488dbaf347",
+    "failure":  null
+}

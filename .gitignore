@@ -1,0 +1,39 @@
+# ---- Java / Maven ----
+target/
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+dependency-reduced-pom.xml
+# Classes that the Avro Maven plugin generates from the SenML schemas during the build.
+src/jobs/prov-aging-dataset-job/src/main/java/org/romanmoravskyi/phd/common/model/SenMLPack.java
+src/jobs/prov-aging-dataset-job/src/main/java/org/romanmoravskyi/phd/common/model/SenMLRecord.java
+
+# ---- .NET ----
+bin/
+obj/
+*.user
+project.lock.json
+artifacts/
+
+# ---- IDE ----
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs / runtime ----
+*.log
+logs/
+# The recorded data contain log files of the original runs; they belong to the repository.
+!data/**
+
+# ---- Experiment output ----
+# The scripts write their output here. The recorded data of the article are in data/.
+results/
+
+# ---- Python ----
+__pycache__/

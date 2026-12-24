@@ -1,0 +1,17 @@
+{
+  "name" : "pav2-opensearch-node",
+  "cluster_name" : "pav2-opensearch-cluster",
+  "cluster_uuid" : "JQe7RKPrTvmMba8PH6bcOQ",
+  "version" : {
+    "distribution" : "opensearch",
+    "number" : "2.15.0",
+    "build_type" : "tar",
+    "build_hash" : "61dbcd0795c9bfe9b81e5762175414bc38bbcadf",
+    "build_date" : "2024-06-20T03:26:49.193630411Z",
+    "build_snapshot" : false,
+    "lucene_version" : "9.10.0",
+    "minimum_wire_compatibility_version" : "7.10.0",
+    "minimum_index_compatibility_version" : "7.0.0"
+  },
+  "tagline" : "The OpenSearch Project: https://opensearch.org/"
+}

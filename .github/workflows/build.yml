@@ -1,0 +1,39 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  numbers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check that the recorded data is unchanged
+        working-directory: data
+        run: sha256sum --check --quiet SHA256SUMS
+      - name: Recompute the numbers of the article
+        run: python3 analysis/check_article_numbers.py
+
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build the provenance library and the dataset job
+        run: mvn -B package
+      - name: Build the generator and run its self-check
+        working-directory: src/experiments/shared/load-driver
+        run: |
+          dotnet build PhD.ProvAging.LoadDriver.csproj
+          dotnet run --no-build --project PhD.ProvAging.LoadDriver.csproj -- --self-check --compression-factor 1

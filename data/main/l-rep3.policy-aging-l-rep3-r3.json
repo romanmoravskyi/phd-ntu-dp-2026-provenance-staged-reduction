@@ -1,0 +1,15 @@
+{
+  "policy": {
+    "policy_id": "aging-l-rep3-r3",
+    "description": "staged-provenance-reduction rung R3 (AGGREGATE -> NONE, ISM delete; tombstone scripted separately, disclosed; design-lock section 1). Run l-rep3.",
+    "default_state": "hold",
+    "states": [
+      {
+        "name": "hold",
+        "actions": [],
+        "transitions": [ { "state_name": "deleted", "conditions": { "min_index_age": "30m" } } ]
+      },
+      { "name": "deleted", "actions": [ { "delete": {} } ], "transitions": [] }
+    ]
+  }
+}

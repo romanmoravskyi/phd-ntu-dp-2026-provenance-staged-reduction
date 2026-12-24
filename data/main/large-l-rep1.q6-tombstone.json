@@ -1,0 +1,31 @@
+{"took":1,"timed_out":false,"_shards":{"total":1,"successful":1,"skipped":0,"failed":0},"hits":{"total":{"value":2,"relation":"eq"},"max_score":0.4700036,"hits":[{"_index":"provenance-tombstones","_id":"HRBLY6ABCpOtAfqML8oU","_score":0.4700036,"_source":{
+    "sourceIndex":  "aging-l-rep1-aggregate",
+    "policyId":  "aging-l-rep1-r3",
+    "demotedAt":  1788372266729,
+    "alertCountTotal":  20000,
+    "readingCountTotal":  80000,
+    "sensorCount":  5000,
+    "firstWindowStart":  1788350590025,
+    "lastWindowEnd":  1788350830092,
+    "ladderPath":  [
+                       "DETAILED",
+                       "SUMMARY",
+                       "AGGREGATE",
+                       "NONE"
+                   ]
+}},{"_index":"provenance-tombstones","_id":"PhCdY6ABCpOtAfqMbsrm","_score":0.4700036,"_source":{
+    "sourceIndex":  "aging-l-rep1-aggregate",
+    "policyId":  "aging-l-rep1-r3",
+    "demotedAt":  1788377657018,
+    "alertCountTotal":  118603,
+    "readingCountTotal":  474412,
+    "sensorCount":  5000,
+    "firstWindowStart":  1788354188221,
+    "lastWindowEnd":  1788355628628,
+    "ladderPath":  [
+                       "DETAILED",
+                       "SUMMARY",
+                       "AGGREGATE",
+                       "NONE"
+                   ]
+}}]}}

@@ -1,0 +1,48 @@
+{
+  "index_patterns": ["provenance-detailed-*"],
+  "priority": 100,
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0,
+      "refresh_interval": "1s",
+      "plugins.index_state_management.rollover_alias": "provenance-detailed-write"
+    },
+    "mappings": {
+      "dynamic": true,
+      "properties": {
+        "alertId":           { "type": "keyword" },
+        "sensorId":          { "type": "keyword" },
+        "timestamp":         { "type": "date", "format": "epoch_millis" },
+        "windowStart":       { "type": "date", "format": "epoch_millis" },
+        "windowEnd":         { "type": "date", "format": "epoch_millis" },
+        "provenanceLevel":   { "type": "keyword" },
+        "sharedSubgraphRef": { "type": "keyword" },
+        "sharedSubgraphId":  { "type": "keyword" },
+        "parentRefs":        { "type": "long" },
+        "tupleCount":        { "type": "integer" },
+        "kind":              { "type": "keyword" },
+        "depth":             { "type": "integer" },
+        "fanIn":             { "type": "integer" },
+        "provenance": {
+          "type": "object",
+          "dynamic": true,
+          "properties": {
+            "readings": {
+              "type": "object",
+              "dynamic": true,
+              "properties": {
+                "value":     { "type": "double" },
+                "uid":       { "type": "long" },
+                "timestamp": { "type": "date", "format": "epoch_millis" }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "_meta": {
+    "description": "Detailed provenance: one document per alert, written by ProvenanceStorageRouterFunction through the alias provenance-detailed-write. provenance.readings.value is explicitly double, so that dynamic mapping does not store it as a 32-bit float. sharedSubgraphRef is the _id of a document in provenance-subgraphs-*, which holds the shared location and metadata block. Only a rollover by an ISM policy needs rollover_alias, and this repository has no such policy."
+  }
+}

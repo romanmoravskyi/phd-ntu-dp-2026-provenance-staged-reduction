@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Staged reduction of stored data provenance: code, experiment scripts and raw data"
+type: software
+authors:
+  - family-names: Moravskyi
+    given-names: Roman
+    orcid: "https://orcid.org/0000-0002-6695-1920"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Improvement of a Data Provenance Storage Method by Staged Reduction of Detail in Stored Records"
+  authors:
+    - family-names: Moravskyi
+      given-names: Roman
+      orcid: "https://orcid.org/0000-0002-6695-1920"
+    - family-names: Levus
+      given-names: Yevheniya
+      orcid: "https://orcid.org/0000-0001-5109-7533"
+  journal: "Information Technology: Computer Science, Software Engineering and Cyber Security"
+  issue: 4
+  start: 308
+  end: 315
+  year: 2026
+  doi: 10.32782/IT/2026-4-32

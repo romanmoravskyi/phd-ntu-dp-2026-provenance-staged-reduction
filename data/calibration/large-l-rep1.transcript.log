@@ -1,0 +1,45 @@
+=== arm L (large, cost metric) start 2026-09-02T15:02:45.4977551Z
+[18:02:45] preflight: arm L rep 1 against http://localhost:9220
+[18:03:05] preflight OK: N=118603 distinctAlerts=118603 G=6017 srcAge=2.44h readingValueType=double
+[18:03:05] ISM scheduler set: job_interval=1min, jitter=0.0 (design-lock section 1)
+[18:03:05] == Run-Aging-Arm L / rep1 -> 
+results\2026-09-02-calibration-large\l-rep1 ==
+[18:03:06] samples: 
+alerts=00005a18-65e6-471b-964c-1a69ff65b9d1,00014fac-e14e-4f96-bea1-dd322c7521bc,00020b3f-04fa-4e6f-be55-75d4c89e4c21 
+meters=urn:dev:mac:C07C36002801,urn:dev:mac:D86641C7B1CB,urn:dev:mac:E8EB52D06960 span=[1788354188221,1788355628628]
+[18:03:06] cloning provenance-detailed-000002 -> aging-l-rep1-detailed (design-lock section 3 clone procedure)
+[18:03:07] clone ready: aging-l-rep1-detailed (118603 docs; creation_date=1788361386206 -- clone time, see AGE 
+CONDITIONS)
+[18:03:07] created explicit-mapping target 'aging-l-rep1-summary' (Rule C)
+[18:03:07] created explicit-mapping target 'aging-l-rep1-aggregate' (Rule C)
+[18:03:08] storage measurement 'detailed' on aging-l-rep1-detailed (two forcemerge + settle 15s cycles, one reading 
+each)
+[18:05:10] storage 'detailed': reading 1: aging-l-rep1-detailed 118603 73762077
+[18:05:10] storage measurement 'subgraphs' on provenance-subgraphs-000002 (two forcemerge + settle 15s cycles, one 
+reading each)
+[18:05:46] storage 'subgraphs': reading 1: provenance-subgraphs-000002 484 191522
+[18:05:46] attaching policy 'aging-l-rep1-r1' to 'aging-l-rep1-detailed' (age now 2.7 min, threshold 10 min)
+[18:16:02] rung 'r1' complete
+[18:16:04] R1 verification: PASS
+[18:16:04] storage measurement 'summary' on aging-l-rep1-summary (two forcemerge + settle 15s cycles, one reading each)
+[18:16:45] storage 'summary': reading 1: aging-l-rep1-summary 118603 39695467
+[18:16:45] deleting run index 'aging-l-rep1-detailed' (R1 complete + verified) -- irreversibility, design-lock section 
+1
+[18:16:45] attaching policy 'aging-l-rep1-r2' to 'aging-l-rep1-summary' (age now 13.6 min, threshold 20 min)
+[18:26:01] rung 'r2' complete
+[18:26:03] R2 verification: PASS
+[18:26:03] storage measurement 'aggregate' on aging-l-rep1-aggregate (two forcemerge + settle 15s cycles, one reading 
+each)
+[18:31:35] storage 'aggregate': reading 1: aging-l-rep1-aggregate 6017 1406490
+[18:31:35] deleting run index 'aging-l-rep1-summary' (R2 complete + verified) -- irreversibility, design-lock section 1
+[18:31:35] tombstone written to 'scratch-calib-tombstones' (_id 9xC_YqABCpOtAfqMPsnr) BEFORE delete-policy attach
+[18:31:36] attaching policy 'aging-l-rep1-r3' to 'aging-l-rep1-aggregate' (age now 28.5 min, threshold 30 min)
+[18:34:52] rung 'r3' complete
+[18:34:52] R3 verification: PASS
+[18:34:52] storage measurement 'tombstones' on scratch-calib-tombstones (two forcemerge + settle 15s cycles, one 
+reading each)
+[18:35:27] storage 'tombstones': reading 1: scratch-calib-tombstones 2 6852
+[18:35:27] -- manifest written: 
+results\2026-09-02-calibration-large\l-rep1\manifest.json 
+(status=completed, preregCommit 511d340c9b938cb0fd711257d304c4f3141d31a9) --
+=== arm L exit=0 end 2026-09-02T15:35:27.9410407Z

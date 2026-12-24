@@ -1,0 +1,23 @@
+reindexed 5000 took 701
+14:56:00 after reindex store=3431000 segs=_0 3430792; files=_0.cfe _0.cfs _0.si segments_2 write.lock 
+ubq updated 5000
+14:56:02 after ubq store=3431000 segs=_0 3434077;_1 3427751; files=_0.cfe _0.cfs _0.si _0_1.fnm _0_1_Lucene90_0.dvd _0_1_Lucene90_0.dvm _1.cfe _1.cfs _1.si segments_2 write.lock 
+14:56:04 after forcemerge#1 store=3431000 segs=_2 5996712; files=_2.fdm _2.fdt _2.fdx _2.fnm _2.kdd _2.kdi _2.kdm _2.nvd _2.nvm _2.si _2_Lucene90_0.dvd _2_Lucene90_0.dvm _2_Lucene99_0.doc _2_Lucene99_0.pos _2_Lucene99_0.tim _2_Lucene99_0.tip _2_Lucene99_0.tmd segments_3 write.lock 
+14:56:11 +5s store=5997071 segs=_2 5996712; files=_2.fdm _2.fdt _2.fdx _2.fnm _2.kdd _2.kdi _2.kdm _2.nvd _2.nvm _2.si _2_Lucene90_0.dvd _2_Lucene90_0.dvm _2_Lucene99_0.doc _2_Lucene99_0.pos _2_Lucene99_0.tim _2_Lucene99_0.tip _2_Lucene99_0.tmd segments_3 write.lock 
+14:56:12 after _refresh store=5997071 segs=_2 5996712; files=_2.fdm _2.fdt _2.fdx _2.fnm _2.kdd _2.kdi _2.kdm _2.nvd _2.nvm _2.si _2_Lucene90_0.dvd _2_Lucene90_0.dvm _2_Lucene99_0.doc _2_Lucene99_0.pos _2_Lucene99_0.tim _2_Lucene99_0.tip _2_Lucene99_0.tmd segments_3 write.lock 
+14:56:14 after _flush store=5997071 segs=_2 5996712; files=_2.fdm _2.fdt _2.fdx _2.fnm _2.kdd _2.kdi _2.kdm _2.nvd _2.nvm _2.si _2_Lucene90_0.dvd _2_Lucene90_0.dvm _2_Lucene99_0.doc _2_Lucene99_0.pos _2_Lucene99_0.tim _2_Lucene99_0.tip _2_Lucene99_0.tmd segments_3 write.lock 
+14:56:36 +20s store=5997071 segs=_2 5996712; files=_2.fdm _2.fdt _2.fdx _2.fnm _2.kdd _2.kdi _2.kdm _2.nvd _2.nvm _2.si _2_Lucene90_0.dvd _2_Lucene90_0.dvm _2_Lucene99_0.doc _2_Lucene99_0.pos _2_Lucene99_0.tim _2_Lucene99_0.tip _2_Lucene99_0.tmd segments_3 write.lock 
+14:56:41 after a search +3s store=5997071 segs=_2 5996712; files=_2.fdm _2.fdt _2.fdx _2.fnm _2.kdd _2.kdi _2.kdm _2.nvd _2.nvm _2.si _2_Lucene90_0.dvd _2_Lucene90_0.dvm _2_Lucene99_0.doc _2_Lucene99_0.pos _2_Lucene99_0.tim _2_Lucene99_0.tip _2_Lucene99_0.tmd segments_3 write.lock 
+14:57:18 +30s store=5997071 segs=_2 5996712; files=_2.fdm _2.fdt _2.fdx _2.fnm _2.kdd _2.kdi _2.kdm _2.nvd _2.nvm _2.si _2_Lucene90_0.dvd _2_Lucene90_0.dvm _2_Lucene99_0.doc _2_Lucene99_0.pos _2_Lucene99_0.tim _2_Lucene99_0.tip _2_Lucene99_0.tmd segments_3 write.lock 
+14:57:19 after forcemerge#2 store=9424654 segs=_2 5996712;_3 3427579; files=_2.fdm _2.fdt _2.fdx _2.fnm _2.kdd _2.kdi _2.kdm _2.nvd _2.nvm _2.si _2_Lucene90_0.dvd _2_Lucene90_0.dvm _2_Lucene99_0.doc _2_Lucene99_0.pos _2_Lucene99_0.tim _2_Lucene99_0.tip _2_Lucene99_0.tmd _3.fdm _3.fdt _3.fdx _3.fnm _3.kdd _3.kdi _3.kdm _3.nvd _3.nvm _3.si _3_Lucene90_0.dvd _3_Lucene90_0.dvm _3_Lucene99_0.doc _3_Lucene99_0.pos _3_Lucene99_0.tim _3_Lucene99_0.tip _3_Lucene99_0.tmd segments_4 write.lock 
+14:57:26 +5s store=9424654 segs=_2 5996712;_3 3427579; files=_2.fdm _2.fdt _2.fdx _2.fnm _2.kdd _2.kdi _2.kdm _2.nvd _2.nvm _2.si _2_Lucene90_0.dvd _2_Lucene90_0.dvm _2_Lucene99_0.doc _2_Lucene99_0.pos _2_Lucene99_0.tim _2_Lucene99_0.tip _2_Lucene99_0.tmd _3.fdm _3.fdt _3.fdx _3.fnm _3.kdd _3.kdi _3.kdm _3.nvd _3.nvm _3.si _3_Lucene90_0.dvd _3_Lucene90_0.dvm _3_Lucene99_0.doc _3_Lucene99_0.pos _3_Lucene99_0.tim _3_Lucene99_0.tip _3_Lucene99_0.tmd segments_4 write.lock 
+== 14:58:19 leases/seqno
+seq_no {'max_seq_no': 9999, 'local_checkpoint': 9999, 'global_checkpoint': 9999}
+retention_leases {"primary_term": 1, "version": 2, "leases": [{"id": "peer_recovery/K9s7Rx4YR-eyDMMAGJcafg", "retaining_seq_no": 10000, "timestamp": 1788360989624, "source": "peer recovery"}]}
+after refresh: store=3427942 segs=_3 5000 0 3427579;
+index.refresh_interval = 1s
+index.search.idle.after = 30s
+index.soft_deletes.enabled = true
+index.soft_deletes.retention.operations = 0
+index.soft_deletes.retention_lease.period = 12h
+index.store.stats_refresh_interval = 10s

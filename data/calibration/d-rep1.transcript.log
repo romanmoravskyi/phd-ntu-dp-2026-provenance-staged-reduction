@@ -1,0 +1,21 @@
+=== arm D start 2026-09-02T14:03:22.8242471Z
+[17:03:23] preflight: arm D rep 1 against http://localhost:9220
+[17:03:28] preflight OK: N=20000 distinctAlerts=20000 G=5000 srcAge=20.27h readingValueType=double
+[17:03:28] ISM scheduler set: job_interval=1min, jitter=0.0 (design-lock section 1)
+[17:03:28] == Run-Aging-Arm D / rep1 -> 
+results\2026-09-02-calibration\d-rep1 ==
+[17:03:28] samples: 
+alerts=0000c7da-c996-460a-a6c0-e6f903e2eba3,0002351c-1d0f-4923-b39e-ea761ab98222,0003d9c7-3271-4fdc-ad66-3ea20634626e 
+meters=urn:dev:mac:36FE79C4E5B8,urn:dev:mac:A5D6468287CF,urn:dev:mac:F982C6EB9329 span=[1788350590025,1788350830092]
+[17:03:28] cloning provenance-detailed-000001 -> aging-d-rep1-detailed (design-lock section 3 clone procedure)
+[17:03:28] clone ready: aging-d-rep1-detailed (20000 docs; creation_date=1788357808619 -- clone time, see AGE 
+CONDITIONS)
+[17:03:29] storage measurement 'detailed' on aging-d-rep1-detailed (two forcemerge + settle 15s cycles, one reading 
+each)
+[17:04:40] storage 'detailed': reading 1: aging-d-rep1-detailed 20000 12453949
+[17:04:40] attaching policy 'aging-d-rep1-delete' to 'aging-d-rep1-detailed' (age now 1.2 min, threshold 10 min)
+[17:14:41] rung 'delete' complete
+[17:14:42] -- manifest written: 
+results\2026-09-02-calibration\d-rep1\manifest.json 
+(status=completed, preregCommit 511d340c9b938cb0fd711257d304c4f3141d31a9) --
+=== arm D exit=0 end 2026-09-02T14:14:42.5172835Z

@@ -1,0 +1,20 @@
+repoCommit=380d20e22b9da0abb8cc0b3cb4ff1768c03717ed
+waitingUntilUtc=2026-09-02T12:03:00.0000000Z
+startUtc=2026-09-02T12:03:00.8442412Z
+docsBefore={"count":0,"_shards":{"total":1,"successful":1,"skipped":0,"failed":0}}
+command=dotnet run --project src\experiments\shared\load-driver\PhD.ProvAging.LoadDriver.csproj -- --compression-factor 1 --meters 5000 --locations 100 --locations-per-region 10 --minutes 4 --pack-seconds 30 --profile-start 2013-01-01T00:00:00Z --seed 12345 --anomaly-share 0.02 --anomaly-mode sustained --anomaly-offset-min 1 --metadata-update-share 0.05 --metadata-update-min 5 --bootstrap localhost:9112
+meters=5000 locations=100 locationsPerRegion=10 regions=10 packSeconds=30 compressionFactor=1 profileStart=2013-01-01T00:00:00.0000000+00:00 anomalyShare=0.02 anomalyOffsetMin=1 anomalyRegion=all anomalyMode=sustained metadataUpdateShare=0.05 metadataUpdateMin=5 bootstrap=localhost:9112
+LOADDRIVER_START 2026-09-02T12:03:09.889Z compressionFactor=1
+TotalElapsed=00:04:00.0719847 readingProduced=40000 readingDropped=0 metadataProduced=5000 metadataDropped=0
+achievedPacksPerSecond=166.62 achievedRecordsPerSecond=1166.32
+LOADDRIVER_ACHIEVED_RATE 1166.32
+LOADDRIVER_END 2026-09-02T12:07:10.097Z
+LOADDRIVER_DROPPED 0
+driverExit=0 endUtc=2026-09-02T12:07:10.2737421Z
+docsAfter150s={"count":20000,"_shards":{"total":1,"successful":1,"skipped":0,"failed":0}}
+docsAfter210s={"count":20000,"_shards":{"total":1,"successful":1,"skipped":0,"failed":0}}
+indices:
+health status index                       uuid                   pri rep docs.count docs.deleted store.size pri.store.size
+green  open   provenance-summary-000001   tip3LnOBR3mtxaCjFSFlPQ   1   0          0            0       208b           208b
+green  open   provenance-detailed-000001  lfqh0Vw-S1Gby-IEJ612lw   1   0      20000            0     12.3mb         12.3mb
+green  open   provenance-subgraphs-000001 c-SVS3T2SZKd_pY9ImNq1Q   1   0        100            0     42.8kb         42.8kb

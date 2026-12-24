@@ -1,0 +1,6 @@
+reading 1: provenance-detailed-000001 20000 12453949
+reading 2: provenance-detailed-000001 20000 12453949
+index                      shard prirep ip         segment generation docs.count docs.deleted   size size.memory committed searchable version compound
+provenance-detailed-000001 0     p      172.19.0.4 _5               5      20000            0 11.8mb           0 true      true       9.10.0  false
+
+index.codec: (cluster default -- no override, design-lock section 8)

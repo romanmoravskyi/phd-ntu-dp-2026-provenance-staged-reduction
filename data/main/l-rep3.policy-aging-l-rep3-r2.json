@@ -1,0 +1,43 @@
+{
+  "policy": {
+    "policy_id": "aging-l-rep3-r2",
+    "description": "staged-provenance-reduction rung R2 (SUMMARY -> AGGREGATE, meter-period supernode collapse; design-lock section 1). Run l-rep3.",
+    "default_state": "summary-hold",
+    "states": [
+      {
+        "name": "summary-hold",
+        "actions": [],
+        "transitions": [ { "state_name": "aggregate", "conditions": { "min_index_age": "20m" } } ]
+      },
+      {
+        "name": "aggregate",
+        "actions": [
+          {
+            "transform": {
+              "ism_transform": {
+                "description": "Meter-period collapse: group (sensorId, sharedSubgraphRef, 1h UTC bucket of windowStart); alertId dropped, no ID array.",
+                "target_index": "aging-l-rep3-aggregate",
+                "page_size": 1000,
+                "data_selection_query": { "match_all": {} },
+                "groups": [
+                  { "terms": { "source_field": "sensorId", "target_field": "sensorId" } },
+                  { "terms": { "source_field": "sharedSubgraphRef", "target_field": "sharedSubgraphRef" } },
+                  { "date_histogram": { "source_field": "windowStart", "target_field": "bucketStart", "fixed_interval": "1h", "timezone": "UTC" } }
+                ],
+                "aggregations": {
+                  "alertCount": { "value_count": { "field": "alertId" } },
+                  "readingCountTotal": { "sum": { "field": "readingCount" } },
+                  "minReadingValue": { "min": { "field": "minReadingValue" } },
+                  "maxReadingValue": { "max": { "field": "maxReadingValue" } },
+                  "firstWindowStart": { "min": { "field": "windowStart" } },
+                  "lastWindowEnd": { "max": { "field": "windowEnd" } }
+                }
+              }
+            }
+          }
+        ],
+        "transitions": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+# LF in every checkout, so a file is the same on Windows and Linux.
+* text=auto eol=lf
+# Raw data: byte for byte as recorded, whatever the platform. data/SHA256SUMS depends on it.
+data/** -text

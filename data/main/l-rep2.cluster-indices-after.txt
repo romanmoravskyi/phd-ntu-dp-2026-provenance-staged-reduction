@@ -1,0 +1,13 @@
+health status index                          uuid                   pri rep docs.count docs.deleted store.size pri.store.size
+green  open   .opensearch-observability      E306J5baQaStrsugNCP58A   1   0          0            0        208            208
+green  open   .plugins-ml-config             w7WKBUkPSAqNtpZt1Gv0yw   1   0          1            0       4040           4040
+green  open   provenance-summary-000001      tip3LnOBR3mtxaCjFSFlPQ   1   0          0            0        208            208
+green  open   sensor-readings.aggregated     5QCOU0fZRAC2_A9mqhWWVA   1   0     140000            0   33423078       33423078
+green  open   .ql-datasources                izUzn9rPT5uY-NGOE6RT6A   1   0          0            0        208            208
+green  open   provenance-detailed-000001     lfqh0Vw-S1Gby-IEJ612lw   1   0      20000            0   12453949       12453949
+green  open   provenance-detailed-000002     zF6A8gwDQxCqw0Rh18pDGw   1   0     118603            0   74505895       74505895
+green  open   provenance-tombstones          OWHjh_9vRna7BYw6xSGNVA   1   0          2            0       6887           6887
+green  open   provenance-subgraphs-000002    TV_kmIbBRpOH-ymtY0UEZg   1   0        484            0     191522         191522
+yellow open   .opendistro-job-scheduler-lock NF1eD3H4RYiKPCQcOqryjA   1   1         23          214     113599         113599
+green  open   provenance-subgraphs-000001    c-SVS3T2SZKd_pY9ImNq1Q   1   0        100            0      43884          43884
+green  open   .kibana_1                      LQzuNeyvQxqhMwjS_0-9cw   1   0          2            0      11980          11980

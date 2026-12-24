@@ -1,0 +1,61 @@
+phd-ntu-dp-2026-provenance-staged-reduction
+Copyright 2026 Roman Moravskyi
+
+Code: Apache License, Version 2.0 (see LICENSE).
+Recorded data in data/: Creative Commons Attribution 4.0 International
+(https://creativecommons.org/licenses/by/4.0/).
+
+This product includes software developed as part of the Ananke/Genealog project
+(https://github.com/dmpalyvos/ananke).
+
+Original Ananke/Genealog components are Copyright 2018-2021 Dimitris Palyvos-Giannas
+and licensed under the Apache License 2.0. The 2018-2021 span reflects the GeneaLog
+(2018) and Ananke (PVLDB 14(3), 2021) publications; the Ananke repository's own LICENCE
+file carries the unfilled Apache-2.0 boilerplate copyright line with no holder or year
+recorded, so this year range and the author name above are taken from the papers, not
+from repository copyright headers.
+
+This software contains code derived from the Ananke/Genealog project,
+which is available under the Apache License 2.0.
+
+Derived files in this repository
+--------------------------------
+In src/jobs/prov-aging-dataset-job/src/main/java/org/romanmoravskyi/phd/usecases/storageprovenance/provenance/:
+  GraphAwareAccumulator.java
+In src/libs/phd-urd/src/main/java/org/romanmoravskyi/phd/provenance/:
+  Accumulator.java
+  UrdAccumulator.java
+  model/UrdData.java
+  strategy/ListAggregateStrategy.java
+  strategy/ProvenanceAggregateStrategy.java
+  tuple/BaseTuple.java
+  tuple/TimestampedTuple.java
+  tuple/TimestampedUIDTuple.java
+  tuple/UIDTuple.java
+  tuple/UrdTuple.java
+  tuple/UrdTupleType.java
+All of them differ from the Ananke/GeneaLog originals.
+
+Included library
+----------------
+src/libs/phd-urd is version 1.0.0 of phd-urd, the author's provenance library
+(https://github.com/romanmoravskyi/phd-urd, Apache License 2.0, tag v1.0.0). Its sources,
+pom.xml and NOTICE are included unchanged.
+
+Origin of the rest of the code
+------------------------------
+The dataset job, the generator, the deployment files and the experiment scripts come
+from the author's own research code, under the same author and licence. README.md lists
+what was changed for this repository.
+
+Third-party components (used, not copied; each under its own licence)
+---------------------------------------------------------------------
+Maven:  Apache Flink and its Kafka and OpenSearch connectors, Apache Avro, OpenSearch
+        client, Jackson, Log4j 2 (Apache-2.0); Lombok (MIT).
+NuGet:  Confluent.Kafka and Apache.Avro (Apache-2.0), Newtonsoft.Json (MIT).
+Docker images are pulled at run time and are not part of this repository.
+
+Data
+----
+All data is synthetic. The generator in this repository produced it. Meter identifiers
+(urn:dev:mac:...), locations and values do not belong to real meters or people.

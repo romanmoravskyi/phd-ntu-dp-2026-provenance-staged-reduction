@@ -1,0 +1,16 @@
+{"took":1,"timed_out":false,"_shards":{"total":1,"successful":1,"skipped":0,"failed":0},"hits":{"total":{"value":1,"relation":"eq"},"max_score":0.2876821,"hits":[{"_index":"provenance-tombstones","_id":"HRBLY6ABCpOtAfqML8oU","_score":0.2876821,"_source":{
+    "sourceIndex":  "aging-l-rep1-aggregate",
+    "policyId":  "aging-l-rep1-r3",
+    "demotedAt":  1788372266729,
+    "alertCountTotal":  20000,
+    "readingCountTotal":  80000,
+    "sensorCount":  5000,
+    "firstWindowStart":  1788350590025,
+    "lastWindowEnd":  1788350830092,
+    "ladderPath":  [
+                       "DETAILED",
+                       "SUMMARY",
+                       "AGGREGATE",
+                       "NONE"
+                   ]
+}}]}}

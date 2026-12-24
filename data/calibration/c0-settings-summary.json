@@ -1,0 +1,26 @@
+{
+  "provenance-summary-000001" : {
+    "settings" : {
+      "index" : {
+        "replication" : {
+          "type" : "DOCUMENT"
+        },
+        "codec" : "best_compression",
+        "refresh_interval" : "5s",
+        "number_of_shards" : "1",
+        "plugins" : {
+          "index_state_management" : {
+            "rollover_alias" : "provenance-summary-write"
+          }
+        },
+        "provided_name" : "provenance-summary-000001",
+        "creation_date" : "1788284847110",
+        "number_of_replicas" : "0",
+        "uuid" : "tip3LnOBR3mtxaCjFSFlPQ",
+        "version" : {
+          "created" : "136367827"
+        }
+      }
+    }
+  }
+}

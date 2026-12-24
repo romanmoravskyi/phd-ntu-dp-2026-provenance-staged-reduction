@@ -1,0 +1,4 @@
+health status index                       uuid                   pri rep docs.count docs.deleted store.size pri.store.size
+green  open   provenance-summary-000001   tip3LnOBR3mtxaCjFSFlPQ   1   0          0            0        208            208
+green  open   provenance-detailed-000001  lfqh0Vw-S1Gby-IEJ612lw   1   0      20000            0   12934861       12934861
+green  open   provenance-subgraphs-000001 c-SVS3T2SZKd_pY9ImNq1Q   1   0        100            0      43884          43884

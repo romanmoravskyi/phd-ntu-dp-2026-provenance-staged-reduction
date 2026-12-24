@@ -1,0 +1,30 @@
+{
+  "index_patterns": ["provenance-summary-*"],
+  "priority": 100,
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0,
+      "refresh_interval": "5s",
+      "codec": "best_compression",
+      "plugins.index_state_management.rollover_alias": "provenance-summary-write"
+    },
+    "mappings": {
+      "dynamic": true,
+      "properties": {
+        "sensorId":        { "type": "keyword" },
+        "windowStart":     { "type": "date", "format": "epoch_millis" },
+        "windowEnd":       { "type": "date", "format": "epoch_millis" },
+        "provenanceLevel": { "type": "keyword" },
+        "tupleCount":      { "type": "integer" },
+        "summary": {
+          "type": "object",
+          "dynamic": true
+        }
+      }
+    }
+  },
+  "_meta": {
+    "description": "Summary documents that the Flink job writes when the provenance level is SUMMARY, through the alias provenance-summary-write. The dataset of this repository is generated at the level DETAILED, so this index stays empty. The staged reduction writes its summaries to other indices, which experiments/Run-Aging-Arm.ps1 creates with its own mappings."
+  }
+}

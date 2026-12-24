@@ -1,0 +1,28 @@
+{
+  "index_patterns": ["provenance-subgraphs-*"],
+  "priority": 100,
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0,
+      "refresh_interval": "1s"
+    },
+    "mappings": {
+      "dynamic": true,
+      "properties": {
+        "subgraphId":      { "type": "keyword" },
+        "locationId":      { "type": "keyword" },
+        "locationName":    { "type": "keyword" },
+        "region":          { "type": "keyword" },
+        "facilityType":    { "type": "keyword" },
+        "geohash":         { "type": "keyword" },
+        "firmwareVersion": { "type": "keyword" },
+        "updatedAt":       { "type": "date", "format": "epoch_millis" },
+        "metadataUid":     { "type": "keyword" }
+      }
+    }
+  },
+  "_meta": {
+    "description": "Shared location and metadata blocks. The _id is the SHA-256 of the block. ProvenanceStorageRouterFunction writes a block when it is not in its cache; writing it again overwrites it with the same content. The index has no rollover_alias, because no policy may roll it over: a block must be written again to the same index. Only experiments/Initialize-LargeDataset.ps1 moves the alias provenance-subgraphs-write to a new index, before it starts a new dataset."
+  }
+}

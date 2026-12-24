@@ -1,0 +1,6 @@
+reading 1: aging-l-rep3-detailed 20000 12453883
+reading 2: aging-l-rep3-detailed 20000 12453883
+index                 shard prirep ip         segment generation docs.count docs.deleted   size size.memory committed searchable version compound
+aging-l-rep3-detailed 0     p      172.19.0.4 _0               0      20000            0 11.8mb           0 true      true       9.10.0  false
+
+index.codec: (cluster default -- no override, design-lock section 8)

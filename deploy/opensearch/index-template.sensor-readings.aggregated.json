@@ -1,0 +1,25 @@
+{
+  "index_patterns": ["sensor-readings.aggregated"],
+  "priority": 100,
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0
+    },
+    "mappings": {
+      "properties": {
+        "sensorId":          { "type": "keyword" },
+        "alertId":           { "type": "keyword" },
+        "minTimestamp":      { "type": "date", "format": "epoch_millis" },
+        "maxTimestamp":      { "type": "date", "format": "epoch_millis" },
+        "minValue":          { "type": "double" },
+        "maxValue":          { "type": "double" },
+        "averageValue":      { "type": "double" },
+        "isAnomalyDetected": { "type": "boolean" }
+      }
+    }
+  },
+  "_meta": {
+    "description": "Aggregated result of every window, written by OpenSearchSinkProvider.createAnomalyDetectionResultSink. The time fields are epoch milliseconds and are mapped as dates, so that OpenSearch Dashboards can use maxTimestamp as the time field."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "policy": {
+    "policy_id": "aging-d-rep1-delete",
+    "description": "staged-provenance-reduction arm D (delete-at-age at a1, the graph-database baseline; design-lock section 3). Run d-rep1.",
+    "default_state": "hold",
+    "states": [
+      {
+        "name": "hold",
+        "actions": [],
+        "transitions": [ { "state_name": "deleted", "conditions": { "min_index_age": "10m" } } ]
+      },
+      { "name": "deleted", "actions": [ { "delete": {} } ], "transitions": [] }
+    ]
+  }
+}

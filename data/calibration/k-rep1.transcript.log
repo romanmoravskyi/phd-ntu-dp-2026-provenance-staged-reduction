@@ -1,0 +1,19 @@
+=== arm K start 2026-09-02T14:28:01.8505419Z
+[17:28:02] preflight: arm K rep 1 against http://localhost:9220
+[17:28:06] preflight OK: N=20000 distinctAlerts=20000 G=5000 srcAge=20.68h readingValueType=double
+[17:28:06] ISM scheduler set: job_interval=1min, jitter=0.0 (design-lock section 1)
+[17:28:06] == Run-Aging-Arm K / rep1 -> 
+results\2026-09-02-calibration\k-rep1 ==
+[17:28:06] samples: 
+alerts=0000c7da-c996-460a-a6c0-e6f903e2eba3,0002351c-1d0f-4923-b39e-ea761ab98222,0003d9c7-3271-4fdc-ad66-3ea20634626e 
+meters=urn:dev:mac:36FE79C4E5B8,urn:dev:mac:A5D6468287CF,urn:dev:mac:F982C6EB9329 span=[1788350590025,1788350830092]
+[17:28:07] storage measurement 'detailed-armk' on provenance-detailed-000001 (two forcemerge + settle 15s cycles, one 
+reading each)
+[17:29:18] storage 'detailed-armk': reading 1: provenance-detailed-000001 20000 12453949
+[17:29:18] storage measurement 'subgraphs-armk' on provenance-subgraphs-000001 (two forcemerge + settle 15s cycles, 
+one reading each)
+[17:29:58] storage 'subgraphs-armk': reading 1: provenance-subgraphs-000001 100 43884
+[17:29:58] -- manifest written: 
+results\2026-09-02-calibration\k-rep1\manifest.json 
+(status=completed, preregCommit 511d340c9b938cb0fd711257d304c4f3141d31a9) --
+=== arm K exit=0 end 2026-09-02T14:29:58.4361375Z

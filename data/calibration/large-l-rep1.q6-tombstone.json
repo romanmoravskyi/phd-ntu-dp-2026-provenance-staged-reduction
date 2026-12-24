@@ -1,0 +1,31 @@
+{"took":1,"timed_out":false,"_shards":{"total":1,"successful":1,"skipped":0,"failed":0},"hits":{"total":{"value":2,"relation":"eq"},"max_score":0.18232156,"hits":[{"_index":"scratch-calib-tombstones","_id":"6xCcYqABCpOtAfqM4Mkd","_score":0.18232156,"_source":{
+    "sourceIndex":  "aging-l-rep1-aggregate",
+    "policyId":  "aging-l-rep1-r3",
+    "demotedAt":  1788360843246,
+    "alertCountTotal":  20000,
+    "readingCountTotal":  80000,
+    "sensorCount":  5000,
+    "firstWindowStart":  1788350590025,
+    "lastWindowEnd":  1788350830092,
+    "ladderPath":  [
+                       "DETAILED",
+                       "SUMMARY",
+                       "AGGREGATE",
+                       "NONE"
+                   ]
+}},{"_index":"scratch-calib-tombstones","_id":"9xC_YqABCpOtAfqMPsnr","_score":0.18232156,"_source":{
+    "sourceIndex":  "aging-l-rep1-aggregate",
+    "policyId":  "aging-l-rep1-r3",
+    "demotedAt":  1788363095743,
+    "alertCountTotal":  118603,
+    "readingCountTotal":  474412,
+    "sensorCount":  5000,
+    "firstWindowStart":  1788354188221,
+    "lastWindowEnd":  1788355628628,
+    "ladderPath":  [
+                       "DETAILED",
+                       "SUMMARY",
+                       "AGGREGATE",
+                       "NONE"
+                   ]
+}}]}}
