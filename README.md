@@ -258,3 +258,4 @@ The measuring and comparing logic of the harness was not changed.
 - `GraphAwareAccumulator.java` and the library `phd-urd` contain code derived from GeneaLog and Ananke
   (https://github.com/dmpalyvos/ananke). See [NOTICE](NOTICE).
 - To cite this work, cite the article above. [`CITATION.cff`](CITATION.cff) has the details.
+- Releases of this repository are archived on Zenodo: https://doi.org/10.5281/zenodo.25597075
